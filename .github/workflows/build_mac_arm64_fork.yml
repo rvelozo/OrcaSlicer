@@ -7,7 +7,7 @@ name: Build macOS arm64 (fork)
 on:
   push:
     branches:
-      - p2s-liveview-fallback
+      - codex/p2s-liveview-v2.5.3
   workflow_dispatch:
 
 jobs:
